@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.4
+pandas==3.0.6
+torch==2.5.1+cpu
+sentence-transformers==3.4.1
+transformers==4.48.3
+huggingface-hub==0.36.2
+faiss-cpu==1.10.0
+rapidfuzz==3.12.2
+sentencepiece==0.2.0
+nbconvert==7.17.2
+ipykernel==7.4.0
+jupyterlab==4.6.4
